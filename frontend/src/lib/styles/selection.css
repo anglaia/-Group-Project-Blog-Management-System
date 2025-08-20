@@ -1,0 +1,44 @@
+@layer base {
+  /* 默认选择文本的高亮样式 */
+  ::selection {
+    background-color: rgb(132 204 22 / 0.3);  /* lime-500 with 30% opacity */
+    color: currentColor;    /* 保持文字原色 */
+  }
+
+  /* 暗色模式下的选择文本高亮样式 */
+  .dark ::selection {
+    background-color: rgb(163 230 53 / 0.3);  /* lime-400 with 30% opacity */
+    color: currentColor;
+  }
+  
+  /* 特殊区域(如代码块)的选择文本高亮样式 */
+  pre ::selection {
+    background-color: rgb(132 204 22 / 0.25);  /* lime-500 with 25% opacity */
+    color: currentColor;
+  }
+  
+  .dark pre ::selection {
+    background-color: rgb(163 230 53 / 0.25);  /* lime-400 with 25% opacity */
+    color: currentColor;
+  }
+}
+
+/* 禁用选择的区域 */
+.select-none {
+  user-select: none;
+}
+
+/* 允许选择的区域 */
+.select-text {
+  user-select: text;
+}
+
+/* 允许选择所有内容的区域 */
+.select-all {
+  user-select: all;
+}
+
+/* 自动选择的区域 */
+.select-auto {
+  user-select: auto;
+} 
