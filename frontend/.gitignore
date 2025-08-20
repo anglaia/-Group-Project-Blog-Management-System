@@ -1,6 +1,7 @@
 # Env files
 .env.local
 .env.*.local
+.env
 
 # Dependencies
 /node_modules
